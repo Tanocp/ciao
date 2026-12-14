@@ -1,0 +1,23 @@
+C:\Users\ALUNNO.INF2-13\scuola>doskey /history
+mkdir scuola
+cd scuola
+git init
+echo "ciao" file.txt
+git add .
+git commit -m "primo commit"
+git config --global user.emal "gaetanonapoli595@gmail.com"
+git commit -m "primo commit"
+git config --global user.email "gaetanonapoli595@gmail.com"
+git commit -m "primo commit"
+git add .
+git commit -m "primo commit"
+echo "ciao" file.txt
+eco "ciao" > file.txt
+echo "ciao" > file.txt
+git commit -m "primo commit"
+git add .
+git commit -m "primo commit"
+git branch -M main
+ git remote add origin https://github.com/Tanocp/ciao.git
+git push -u origin main
+doskey /history
